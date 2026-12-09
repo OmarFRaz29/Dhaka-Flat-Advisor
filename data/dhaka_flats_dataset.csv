@@ -1,0 +1,501 @@
+project_name,builder_name,location,latitude,longitude,status,handover_year,size_sqft,bedrooms,bathrooms,balconies,floor,facing,lift,parking,price_bdt
+BTI Crest,BTI,Wari,23.716433,90.423828,Complete,2020,1943,3,2,4,13,East,Yes,Yes,10450000
+Navana Crest,Navana,Rampura,23.76729,90.429454,Complete,2010,1971,3,2,4,4,North,Yes,No,8200000
+Rupayan Tower,Rupayan,Mohammadpur,23.760279,90.358211,Complete,2024,2125,4,4,4,3,South,Yes,Yes,11400000
+Sheltech Tower,Sheltech,Badda,23.774736,90.421199,Complete,2023,1507,3,3,4,12,East,Yes,No,7650000
+Amin Mohammad Skyline,Amin Mohammad,Wari,23.719544,90.42124,Under Construction,2026,2004,4,4,3,10,South,Yes,Yes,8750000
+Sheltech Court,Sheltech,Mirpur,23.800702,90.363398,Complete,2025,2522,3,3,2,5,North,Yes,Yes,13150000
+BTI Skyline,BTI,Mirpur,23.79878,90.366717,Under Construction,2026,2844,4,5,2,10,South,Yes,Yes,14800000
+Bashundhara Skyline,Bashundhara,Badda,23.783695,90.422254,Complete,2014,1516,3,3,2,6,South,No,No,7250000
+Assurance Green Heights,Assurance,Wari,23.713328,90.422706,Under Construction,2028,2513,4,3,4,7,North,Yes,No,11100000
+Bashundhara Lake View,Bashundhara,Badda,23.774812,90.419654,Complete,2022,1744,3,3,2,9,North,Yes,Yes,8200000
+Amin Mohammad Garden,Amin Mohammad,Banani,23.793787,90.404151,Under Construction,2027,2834,4,4,2,9,West,Yes,Yes,19500000
+Shanta Crest,Shanta,Mirpur,23.805065,90.360437,Complete,2014,2542,4,4,3,4,South,Yes,Yes,13150000
+BTI Lake View,BTI,Uttara,23.881177,90.384432,Under Construction,2026,2419,4,3,4,11,South,Yes,Yes,15900000
+Shanta Garden,Shanta,Jatrabari,23.713978,90.440253,Complete,2013,2245,3,4,2,8,South,No,No,10000000
+BTI Palace,BTI,Mohammadpur,23.760164,90.363898,Complete,2014,1285,3,3,2,11,East,No,Yes,6750000
+Tropical Homes Residency,Tropical Homes,Banani,23.789674,90.398409,Complete,2016,2402,3,3,3,13,West,Yes,Yes,18000000
+Ranks FC Horizon,Ranks FC,Baridhara,23.810841,90.420361,Complete,2009,2734,4,3,4,10,East,Yes,Yes,21600000
+BTI Park View,BTI,Mohammadpur,23.764906,90.36606,Under Construction,2026,1752,3,4,2,14,North,Yes,Yes,10050000
+Shanta Crest,Shanta,Khilgaon,23.752696,90.434884,Under Construction,2027,1941,3,2,2,7,East,Yes,No,9600000
+Assurance Green Heights,Assurance,Motijheel,23.726684,90.410265,Complete,2012,2733,4,5,3,6,South,Yes,No,15400000
+Rupayan Skyline,Rupayan,Banani,23.786886,90.399094,Under Construction,2028,1760,3,4,2,5,South,Yes,Yes,13400000
+Navana Lake View,Navana,Mirpur,23.80019,90.36784,Under Construction,2028,2535,4,4,4,6,East,Yes,Yes,11950000
+Assurance Skyline,Assurance,Gulshan,23.800173,90.412632,Complete,2020,2732,4,5,2,8,West,Yes,No,23150000
+Eastern Housing Tower,Eastern Housing,Malibagh,23.742236,90.412646,Under Construction,2029,2433,3,3,4,2,North,Yes,Yes,10150000
+Sheltech Grand,Sheltech,Dhanmondi,23.743754,90.376567,Complete,2022,2058,3,3,3,6,South,No,Yes,18350000
+Bashundhara Horizon,Bashundhara,Malibagh,23.74983,90.406522,Under Construction,2028,2135,4,4,3,8,South,Yes,Yes,11000000
+Sheltech Crest,Sheltech,Baridhara,23.805441,90.415521,Under Construction,2029,2408,4,5,3,2,East,No,Yes,19250000
+BTI Park View,BTI,Mirpur,23.798074,90.360103,Complete,2012,2011,3,3,3,7,North,No,Yes,9650000
+Tropical Homes Tower,Tropical Homes,Motijheel,23.727365,90.424178,Under Construction,2029,1583,3,4,3,10,South,Yes,Yes,7700000
+Tropical Homes Grand,Tropical Homes,Bashundhara R/A,23.813196,90.458209,Under Construction,2028,1531,4,4,3,8,South,Yes,No,8000000
+BTI Garden,BTI,Baridhara,23.810695,90.426501,Complete,2025,1301,2,2,4,10,South,Yes,Yes,12800000
+Navana Park View,Navana,Jatrabari,23.702464,90.429853,Under Construction,2026,2345,4,3,4,4,East,Yes,No,9350000
+Jamuna Builders Park View,Jamuna Builders,Wari,23.724091,90.409916,Complete,2022,1273,3,2,2,13,South,Yes,Yes,6300000
+Ranks FC Residency,Ranks FC,Khilgaon,23.756618,90.423483,Under Construction,2028,2604,5,4,2,10,South,Yes,No,9500000
+Concord Lake View,Concord,Banani,23.78877,90.397768,Complete,2008,1410,3,3,2,10,North,Yes,Yes,11100000
+Rupayan Palace,Rupayan,Jatrabari,23.712388,90.44105,Complete,2017,2119,4,4,2,11,West,Yes,No,9200000
+Bashundhara Garden,Bashundhara,Mohammadpur,23.764789,90.357141,Complete,2019,2712,4,3,2,7,South,Yes,No,13050000
+Ranks FC Residency,Ranks FC,Mirpur,23.806639,90.363759,Complete,2014,2723,4,4,2,1,North,Yes,No,10850000
+Rupayan Grand,Rupayan,Mirpur,23.808998,90.363731,Complete,2010,2097,3,3,3,9,East,Yes,Yes,9650000
+Rupayan Green Heights,Rupayan,Mohammadpur,23.758435,90.363835,Complete,2016,1339,3,2,2,2,South,Yes,No,6300000
+Navana Crest,Navana,Bashundhara R/A,23.822587,90.450805,Complete,2016,1633,3,3,4,9,West,Yes,No,9500000
+Rupayan Residency,Rupayan,Gulshan,23.786766,90.406972,Complete,2025,2461,3,2,4,8,West,Yes,No,20150000
+Rupayan Lake View,Rupayan,Baridhara,23.803843,90.423383,Under Construction,2029,1316,2,2,2,7,West,Yes,Yes,9450000
+Concord Lake View,Concord,Baridhara,23.801415,90.427512,Complete,2019,2595,4,4,3,12,East,Yes,Yes,26750000
+Bashundhara Garden,Bashundhara,Wari,23.716877,90.423677,Under Construction,2028,1842,4,4,4,8,South,Yes,Yes,8500000
+Navana Park View,Navana,Banani,23.797249,90.40644,Complete,2010,1756,2,3,3,3,South,Yes,Yes,12950000
+Amin Mohammad Court,Amin Mohammad,Malibagh,23.747041,90.41385,Complete,2016,2826,5,5,4,11,East,Yes,No,12700000
+Navana Lake View,Navana,Jatrabari,23.717769,90.43344,Under Construction,2027,1496,3,3,2,5,South,Yes,Yes,5900000
+Assurance Lake View,Assurance,Motijheel,23.726749,90.420005,Under Construction,2026,2290,4,5,4,2,East,Yes,Yes,11650000
+Eastern Housing Court,Eastern Housing,Wari,23.721337,90.409474,Under Construction,2026,2434,4,3,2,11,North,Yes,Yes,9950000
+Tropical Homes Park View,Tropical Homes,Khilgaon,23.757185,90.424001,Under Construction,2028,1657,4,4,4,4,South,Yes,Yes,6800000
+Eastern Housing Residency,Eastern Housing,Bashundhara R/A,23.820823,90.450878,Under Construction,2026,1930,4,4,3,12,South,No,No,9850000
+Shanta Park View,Shanta,Mohammadpur,23.773547,90.362631,Complete,2025,1414,2,2,2,6,North,Yes,Yes,7850000
+Ranks FC Park View,Ranks FC,Uttara,23.871762,90.37666,Under Construction,2026,1868,3,4,3,4,East,Yes,Yes,10600000
+Rupayan Grand,Rupayan,Khilgaon,23.757441,90.433601,Complete,2025,1347,3,3,3,8,North,Yes,No,6100000
+Shanta Grand,Shanta,Mirpur,23.800137,90.359748,Complete,2024,1933,4,4,3,10,South,Yes,Yes,10700000
+Assurance Green Heights,Assurance,Mohammadpur,23.764866,90.350627,Complete,2016,1326,2,2,2,1,East,Yes,Yes,7250000
+Navana Court,Navana,Rampura,23.75688,90.424678,Complete,2016,1427,2,2,3,8,East,Yes,Yes,6500000
+Rupayan Lake View,Rupayan,Dhanmondi,23.738648,90.371013,Complete,2018,1645,2,2,3,14,South,Yes,No,14550000
+BTI Court,BTI,Baridhara,23.808367,90.427688,Under Construction,2027,2011,4,4,4,4,South,Yes,Yes,18350000
+Assurance Crest,Assurance,Khilgaon,23.749624,90.426082,Complete,2017,2800,5,5,4,9,South,Yes,Yes,14400000
+Jamuna Builders Palace,Jamuna Builders,Gulshan,23.786516,90.402099,Complete,2022,1863,3,3,3,1,East,Yes,Yes,13700000
+Concord Skyline,Concord,Banani,23.794579,90.406249,Complete,2014,1444,2,2,4,14,North,Yes,No,11850000
+Tropical Homes Green Heights,Tropical Homes,Gulshan,23.794272,90.408657,Complete,2010,1461,3,4,2,5,North,Yes,Yes,10850000
+Tropical Homes Lake View,Tropical Homes,Badda,23.779027,90.419505,Under Construction,2029,2471,4,5,3,8,North,Yes,Yes,10400000
+Eastern Housing Court,Eastern Housing,Bashundhara R/A,23.823036,90.458654,Under Construction,2029,2000,4,3,2,3,East,Yes,Yes,10650000
+Navana Court,Navana,Mohammadpur,23.76147,90.362498,Under Construction,2028,2295,4,4,2,11,West,Yes,Yes,10800000
+Shanta Residency,Shanta,Jatrabari,23.716966,90.433482,Complete,2018,2538,5,5,2,11,North,Yes,No,12500000
+Rupayan Green Heights,Rupayan,Bashundhara R/A,23.825397,90.44905,Complete,2021,2481,3,3,2,2,West,Yes,No,14900000
+Ranks FC Park View,Ranks FC,Banani,23.790039,90.401016,Complete,2012,1341,2,2,3,7,West,Yes,Yes,9150000
+Assurance Palace,Assurance,Khilgaon,23.756533,90.430868,Under Construction,2029,1418,3,4,2,14,South,Yes,Yes,6550000
+Bashundhara Tower,Bashundhara,Banani,23.798358,90.399609,Complete,2023,1977,4,4,3,3,South,Yes,Yes,16250000
+Navana Garden,Navana,Baridhara,23.809621,90.427993,Under Construction,2026,2413,3,4,2,2,North,Yes,Yes,18850000
+Bashundhara Residency,Bashundhara,Mohammadpur,23.766785,90.357553,Complete,2013,1783,3,4,4,4,East,Yes,Yes,8950000
+Rupayan Palace,Rupayan,Baridhara,23.81067,90.419145,Under Construction,2026,1393,3,2,3,7,South,Yes,Yes,12600000
+Concord Garden,Concord,Motijheel,23.730462,90.410002,Complete,2014,2096,3,4,4,8,East,Yes,No,13050000
+Concord Park View,Concord,Wari,23.714994,90.409993,Under Construction,2027,1336,3,3,4,11,North,Yes,No,6400000
+Amin Mohammad Garden,Amin Mohammad,Baridhara,23.803565,90.429201,Complete,2020,2511,4,5,2,9,East,Yes,Yes,20100000
+Sheltech Grand,Sheltech,Banani,23.79084,90.411461,Under Construction,2027,2828,3,3,4,12,East,Yes,Yes,24000000
+Tropical Homes Park View,Tropical Homes,Wari,23.717541,90.411013,Complete,2011,2681,4,4,4,8,North,Yes,Yes,11400000
+Rupayan Court,Rupayan,Badda,23.77457,90.422402,Under Construction,2029,2423,3,3,2,10,East,Yes,No,10800000
+Assurance Park View,Assurance,Uttara,23.873028,90.387118,Under Construction,2028,2713,4,4,3,13,West,Yes,Yes,17250000
+Navana Court,Navana,Badda,23.780337,90.428115,Complete,2023,2113,4,4,3,6,West,Yes,No,9600000
+Amin Mohammad Crest,Amin Mohammad,Dhanmondi,23.742344,90.378317,Under Construction,2026,2778,5,6,3,13,East,Yes,Yes,20450000
+Assurance Lake View,Assurance,Dhanmondi,23.751927,90.370213,Complete,2014,1830,3,4,4,6,South,Yes,Yes,15450000
+Sheltech Grand,Sheltech,Baridhara,23.798208,90.426652,Complete,2023,1971,3,2,3,14,North,No,Yes,18050000
+Bashundhara Residency,Bashundhara,Khilgaon,23.758873,90.436991,Under Construction,2026,1974,4,3,3,2,North,Yes,No,7700000
+BTI Horizon,BTI,Baridhara,23.809314,90.42714,Under Construction,2027,1439,2,2,3,14,South,Yes,Yes,14650000
+Navana Skyline,Navana,Uttara,23.86898,90.372345,Under Construction,2029,2393,3,4,2,12,East,Yes,Yes,15350000
+BTI Court,BTI,Motijheel,23.738107,90.410684,Under Construction,2026,1408,3,4,2,1,South,Yes,Yes,7950000
+Sheltech Green Heights,Sheltech,Wari,23.712403,90.410376,Complete,2015,1773,3,3,3,11,South,Yes,No,8400000
+Shanta Tower,Shanta,Banani,23.799966,90.399377,Under Construction,2029,1347,3,2,3,6,North,Yes,No,9750000
+Bashundhara Lake View,Bashundhara,Malibagh,23.747779,90.409163,Complete,2016,1653,3,3,4,11,East,Yes,No,7500000
+Assurance Residency,Assurance,Wari,23.710517,90.412396,Under Construction,2027,1807,3,3,3,8,South,Yes,Yes,8600000
+Amin Mohammad Green Heights,Amin Mohammad,Malibagh,23.750872,90.408425,Complete,2014,2594,4,4,4,13,South,Yes,Yes,11650000
+Navana Lake View,Navana,Dhanmondi,23.748268,90.371286,Complete,2012,2084,3,4,2,3,South,Yes,Yes,16650000
+Concord Crest,Concord,Khilgaon,23.758947,90.421707,Complete,2025,2455,3,3,2,2,East,Yes,No,12150000
+Concord Garden,Concord,Uttara,23.87426,90.380856,Under Construction,2028,1388,3,2,4,9,North,No,Yes,8550000
+Eastern Housing Garden,Eastern Housing,Uttara,23.882824,90.377764,Complete,2015,2821,5,5,2,2,North,Yes,No,14700000
+Assurance Tower,Assurance,Motijheel,23.73657,90.415426,Complete,2009,1864,3,3,2,7,South,Yes,Yes,11400000
+Amin Mohammad Lake View,Amin Mohammad,Mirpur,23.810982,90.367964,Under Construction,2029,2102,4,5,3,4,East,No,Yes,8350000
+Eastern Housing Garden,Eastern Housing,Gulshan,23.789791,90.41386,Under Construction,2026,2712,3,3,4,8,North,Yes,Yes,21950000
+Jamuna Builders Grand,Jamuna Builders,Mirpur,23.805708,90.37275,Complete,2009,2325,4,4,3,3,West,Yes,Yes,8250000
+Navana Garden,Navana,Rampura,23.766403,90.42155,Complete,2010,1641,4,4,3,8,South,Yes,No,7650000
+Tropical Homes Tower,Tropical Homes,Khilgaon,23.750388,90.429356,Complete,2010,2754,4,4,2,8,East,Yes,Yes,10300000
+Navana Grand,Navana,Banani,23.799943,90.406448,Complete,2015,2038,3,4,3,5,East,Yes,Yes,15800000
+BTI Palace,BTI,Motijheel,23.739974,90.4226,Complete,2017,1577,4,5,2,8,East,No,Yes,9400000
+Concord Lake View,Concord,Rampura,23.75603,90.421577,Complete,2025,2406,4,4,2,8,North,No,Yes,11150000
+Shanta Skyline,Shanta,Baridhara,23.804696,90.428383,Under Construction,2028,1454,3,4,4,10,West,Yes,Yes,13800000
+Navana Lake View,Navana,Badda,23.787391,90.427796,Complete,2021,1981,3,3,2,7,South,Yes,Yes,10150000
+Rupayan Green Heights,Rupayan,Banani,23.787013,90.399422,Complete,2008,1702,3,3,4,14,West,Yes,Yes,13450000
+Rupayan Grand,Rupayan,Khilgaon,23.746615,90.428005,Complete,2019,2306,3,4,3,9,East,Yes,Yes,11550000
+Jamuna Builders Garden,Jamuna Builders,Bashundhara R/A,23.814002,90.459587,Under Construction,2026,1447,2,2,3,8,East,Yes,No,7000000
+Amin Mohammad Garden,Amin Mohammad,Baridhara,23.805487,90.417647,Complete,2017,2100,3,3,4,8,North,Yes,Yes,17300000
+Sheltech Park View,Sheltech,Gulshan,23.794707,90.4135,Under Construction,2028,1277,3,3,2,7,East,Yes,Yes,10250000
+Assurance Residency,Assurance,Bashundhara R/A,23.814748,90.456523,Under Construction,2027,2495,4,4,3,10,East,Yes,Yes,15350000
+Navana Skyline,Navana,Banani,23.79447,90.410425,Under Construction,2029,1431,3,3,2,11,West,Yes,Yes,10800000
+Shanta Skyline,Shanta,Badda,23.773619,90.425698,Complete,2014,2452,3,2,2,6,South,Yes,No,12800000
+Sheltech Garden,Sheltech,Wari,23.722528,90.414022,Under Construction,2026,1579,4,4,2,7,South,Yes,Yes,7350000
+Rupayan Garden,Rupayan,Baridhara,23.811981,90.423816,Complete,2014,2372,3,3,3,5,West,Yes,Yes,20000000
+Amin Mohammad Tower,Amin Mohammad,Khilgaon,23.756386,90.422739,Under Construction,2027,1824,2,2,3,7,North,Yes,No,6500000
+Shanta Palace,Shanta,Wari,23.716014,90.417912,Under Construction,2028,2483,4,5,2,14,North,Yes,No,12050000
+Shanta Green Heights,Shanta,Banani,23.790235,90.410913,Complete,2020,2445,4,4,4,1,East,Yes,Yes,21450000
+Assurance Garden,Assurance,Badda,23.78485,90.424053,Under Construction,2029,1922,3,4,2,4,North,Yes,No,7900000
+Amin Mohammad Crest,Amin Mohammad,Dhanmondi,23.750453,90.373945,Complete,2021,2165,4,3,2,8,North,Yes,Yes,17250000
+Shanta Tower,Shanta,Banani,23.789934,90.407977,Complete,2010,1946,4,4,3,7,West,Yes,No,14900000
+Ranks FC Court,Ranks FC,Baridhara,23.800386,90.418076,Complete,2011,1459,2,2,2,3,East,Yes,Yes,11550000
+Concord Park View,Concord,Jatrabari,23.716678,90.439616,Complete,2022,2738,5,5,2,4,South,Yes,Yes,12100000
+Concord Crest,Concord,Dhanmondi,23.74556,90.382027,Complete,2010,2624,4,4,3,13,South,No,Yes,21600000
+Ranks FC Residency,Ranks FC,Wari,23.72309,90.42361,Under Construction,2028,1508,3,2,2,11,North,Yes,Yes,6600000
+Amin Mohammad Grand,Amin Mohammad,Wari,23.720712,90.416583,Under Construction,2029,1655,3,3,4,8,East,No,Yes,6950000
+Shanta Court,Shanta,Baridhara,23.80139,90.423702,Complete,2016,2235,3,3,2,13,West,Yes,Yes,21800000
+Ranks FC Tower,Ranks FC,Rampura,23.759343,90.432122,Complete,2016,1979,3,3,3,4,South,Yes,Yes,8400000
+Rupayan Crest,Rupayan,Wari,23.710935,90.424336,Complete,2015,2090,4,5,2,13,North,Yes,Yes,9900000
+BTI Court,BTI,Malibagh,23.749258,90.407256,Under Construction,2026,2735,4,4,3,8,South,Yes,Yes,13050000
+Shanta Lake View,Shanta,Khilgaon,23.745121,90.434236,Under Construction,2027,2572,4,4,2,5,South,No,Yes,11250000
+BTI Tower,BTI,Wari,23.723245,90.413171,Under Construction,2028,1905,3,3,3,13,North,Yes,Yes,8950000
+Tropical Homes Palace,Tropical Homes,Dhanmondi,23.753057,90.37272,Under Construction,2026,2353,4,5,2,5,East,Yes,Yes,15700000
+Assurance Horizon,Assurance,Uttara,23.875049,90.378045,Complete,2019,1705,3,3,2,9,East,Yes,Yes,11350000
+Ranks FC Garden,Ranks FC,Dhanmondi,23.753348,90.375869,Complete,2025,2582,4,5,3,11,East,Yes,Yes,20850000
+Eastern Housing Garden,Eastern Housing,Malibagh,23.742894,90.408471,Under Construction,2028,1442,2,2,4,2,North,No,Yes,5150000
+Sheltech Grand,Sheltech,Gulshan,23.78972,90.410065,Complete,2009,1836,3,2,3,11,South,Yes,Yes,15400000
+Assurance Green Heights,Assurance,Wari,23.714706,90.418319,Complete,2022,1650,3,3,4,13,West,Yes,Yes,8650000
+Concord Crest,Concord,Jatrabari,23.71777,90.441761,Complete,2020,1795,4,5,2,9,North,Yes,Yes,8550000
+Sheltech Tower,Sheltech,Wari,23.715791,90.411036,Complete,2015,1310,2,2,3,5,North,Yes,Yes,6350000
+Bashundhara Green Heights,Bashundhara,Rampura,23.754039,90.417879,Complete,2010,1340,3,3,2,4,South,Yes,Yes,5850000
+Amin Mohammad Crest,Amin Mohammad,Gulshan,23.787358,90.414262,Under Construction,2027,1414,3,3,3,3,South,Yes,Yes,10350000
+Eastern Housing Palace,Eastern Housing,Banani,23.789591,90.397035,Complete,2018,2544,4,4,4,10,North,Yes,Yes,20800000
+Bashundhara Horizon,Bashundhara,Badda,23.782154,90.421929,Complete,2011,1770,3,3,3,7,East,Yes,Yes,8250000
+Jamuna Builders Grand,Jamuna Builders,Dhanmondi,23.753731,90.368193,Complete,2018,1509,3,4,4,6,South,Yes,No,11150000
+Tropical Homes Park View,Tropical Homes,Jatrabari,23.704457,90.437836,Under Construction,2029,1622,3,2,4,14,North,Yes,No,5750000
+Tropical Homes Tower,Tropical Homes,Badda,23.779923,90.433081,Under Construction,2026,2088,3,3,4,7,East,Yes,Yes,9350000
+BTI Palace,BTI,Dhanmondi,23.74091,90.369414,Under Construction,2026,2301,4,4,3,6,West,Yes,No,16200000
+Jamuna Builders Residency,Jamuna Builders,Bashundhara R/A,23.826548,90.455013,Complete,2021,1914,3,3,2,7,East,Yes,Yes,10750000
+Rupayan Skyline,Rupayan,Khilgaon,23.75135,90.425474,Complete,2016,1702,3,3,2,2,South,Yes,Yes,7950000
+Eastern Housing Tower,Eastern Housing,Malibagh,23.748487,90.414496,Complete,2013,1776,3,2,2,10,North,Yes,Yes,7850000
+Eastern Housing Park View,Eastern Housing,Mohammadpur,23.770801,90.360718,Complete,2025,2617,4,4,4,6,South,Yes,Yes,13450000
+Ranks FC Lake View,Ranks FC,Jatrabari,23.707182,90.433677,Complete,2011,1836,3,2,2,7,West,Yes,No,7250000
+Assurance Garden,Assurance,Mohammadpur,23.773738,90.354741,Complete,2017,1582,4,4,3,1,South,No,Yes,8200000
+Tropical Homes Green Heights,Tropical Homes,Rampura,23.759269,90.420203,Complete,2012,1456,3,3,3,4,West,Yes,Yes,5600000
+Bashundhara Tower,Bashundhara,Banani,23.789421,90.410701,Under Construction,2028,1846,3,3,3,4,North,Yes,Yes,12650000
+Tropical Homes Grand,Tropical Homes,Gulshan,23.795917,90.415685,Complete,2024,2136,3,3,2,2,East,Yes,Yes,18550000
+Bashundhara Palace,Bashundhara,Banani,23.789844,90.400682,Complete,2018,2571,4,4,2,8,West,Yes,Yes,20050000
+Assurance Green Heights,Assurance,Banani,23.800856,90.404368,Complete,2012,1919,3,3,2,6,South,Yes,No,15150000
+Ranks FC Crest,Ranks FC,Uttara,23.869409,90.387408,Under Construction,2028,1358,3,4,3,11,East,Yes,No,7650000
+Concord Skyline,Concord,Baridhara,23.796679,90.421171,Under Construction,2027,1463,3,3,3,1,East,Yes,Yes,12900000
+Ranks FC Residency,Ranks FC,Bashundhara R/A,23.819343,90.447029,Complete,2021,1327,2,3,3,13,South,Yes,Yes,9100000
+Sheltech Court,Sheltech,Mirpur,23.79892,90.371792,Complete,2018,2023,3,4,3,12,West,Yes,Yes,10400000
+Rupayan Crest,Rupayan,Dhanmondi,23.742637,90.378607,Under Construction,2026,2755,4,4,2,2,North,Yes,Yes,19350000
+Navana Skyline,Navana,Jatrabari,23.709286,90.439961,Under Construction,2027,1664,3,3,3,3,North,Yes,No,6750000
+Amin Mohammad Garden,Amin Mohammad,Khilgaon,23.757374,90.425053,Complete,2020,2688,5,6,2,2,South,Yes,Yes,12000000
+Sheltech Horizon,Sheltech,Baridhara,23.801123,90.419894,Complete,2023,1436,2,2,2,10,West,Yes,Yes,13500000
+Bashundhara Park View,Bashundhara,Uttara,23.876442,90.38385,Complete,2013,2000,3,3,2,6,South,Yes,Yes,13250000
+Assurance Horizon,Assurance,Mirpur,23.797685,90.367692,Under Construction,2029,1729,4,4,2,8,North,No,Yes,7750000
+Tropical Homes Court,Tropical Homes,Wari,23.719399,90.41246,Complete,2018,1379,3,3,3,11,East,Yes,Yes,6950000
+Tropical Homes Court,Tropical Homes,Malibagh,23.744677,90.420553,Complete,2016,1282,2,2,2,3,South,Yes,Yes,5550000
+Sheltech Horizon,Sheltech,Malibagh,23.747546,90.412777,Complete,2025,2221,3,3,2,5,South,No,No,11300000
+BTI Tower,BTI,Uttara,23.8725,90.374293,Complete,2015,2146,4,5,4,7,South,Yes,Yes,15200000
+Amin Mohammad Grand,Amin Mohammad,Mohammadpur,23.767378,90.358568,Under Construction,2027,2599,3,3,2,1,South,Yes,Yes,12450000
+Shanta Residency,Shanta,Bashundhara R/A,23.812406,90.456246,Under Construction,2028,1741,3,3,4,2,South,Yes,Yes,10700000
+Concord Court,Concord,Badda,23.77932,90.430728,Complete,2017,2835,5,4,2,13,South,Yes,No,16550000
+Concord Park View,Concord,Mohammadpur,23.764897,90.356465,Under Construction,2026,1892,4,3,3,3,East,Yes,Yes,9500000
+Assurance Park View,Assurance,Motijheel,23.738563,90.413001,Complete,2011,2364,3,3,2,5,East,Yes,No,13200000
+Sheltech Park View,Sheltech,Gulshan,23.784675,90.409323,Complete,2023,1723,4,3,3,11,South,Yes,Yes,15350000
+Ranks FC Court,Ranks FC,Dhanmondi,23.747394,90.372759,Complete,2016,2056,4,4,3,2,East,Yes,Yes,15800000
+Bashundhara Green Heights,Bashundhara,Khilgaon,23.757903,90.422981,Under Construction,2027,2704,4,4,3,14,South,Yes,Yes,12100000
+Tropical Homes Crest,Tropical Homes,Wari,23.719879,90.414159,Complete,2012,1495,3,2,3,13,North,Yes,No,6400000
+Shanta Green Heights,Shanta,Jatrabari,23.711145,90.426785,Complete,2008,1555,3,3,4,10,South,Yes,Yes,7400000
+Jamuna Builders Residency,Jamuna Builders,Mirpur,23.800571,90.367138,Complete,2025,1802,3,3,3,10,North,Yes,Yes,7400000
+Sheltech Park View,Sheltech,Badda,23.786326,90.429573,Complete,2025,1888,3,3,4,9,North,Yes,Yes,9550000
+Assurance Green Heights,Assurance,Bashundhara R/A,23.824352,90.450733,Complete,2025,2503,4,4,4,3,North,Yes,Yes,16150000
+Amin Mohammad Court,Amin Mohammad,Rampura,23.756388,90.430111,Complete,2024,2728,5,5,2,9,West,Yes,No,13000000
+Shanta Grand,Shanta,Gulshan,23.791902,90.406516,Under Construction,2028,2486,4,4,2,14,West,Yes,Yes,19100000
+Assurance Skyline,Assurance,Baridhara,23.806019,90.428595,Complete,2014,1757,3,3,3,12,South,Yes,Yes,16850000
+Ranks FC Lake View,Ranks FC,Khilgaon,23.755503,90.427037,Under Construction,2028,2766,4,4,3,12,East,No,No,10100000
+Amin Mohammad Grand,Amin Mohammad,Mohammadpur,23.762903,90.359293,Complete,2008,1250,2,2,3,7,South,Yes,Yes,6550000
+BTI Lake View,BTI,Malibagh,23.751948,90.413265,Under Construction,2029,1771,3,2,2,4,North,Yes,No,8350000
+Rupayan Crest,Rupayan,Bashundhara R/A,23.821219,90.455748,Complete,2019,2412,4,5,2,2,North,Yes,Yes,16000000
+Ranks FC Garden,Ranks FC,Baridhara,23.803217,90.420438,Under Construction,2028,1859,4,3,2,1,South,Yes,Yes,14600000
+Eastern Housing Grand,Eastern Housing,Khilgaon,23.753678,90.428308,Under Construction,2029,2631,4,5,2,2,North,No,Yes,9550000
+Bashundhara Crest,Bashundhara,Gulshan,23.788838,90.407708,Complete,2024,1989,3,3,2,9,East,Yes,Yes,18600000
+Rupayan Residency,Rupayan,Rampura,23.758482,90.421617,Under Construction,2029,2713,5,6,2,13,West,Yes,No,12650000
+Ranks FC Green Heights,Ranks FC,Baridhara,23.807466,90.42616,Complete,2019,2584,4,4,3,13,North,Yes,Yes,22400000
+Assurance Grand,Assurance,Rampura,23.764913,90.424246,Complete,2009,2576,4,4,3,13,East,Yes,No,12600000
+Shanta Green Heights,Shanta,Bashundhara R/A,23.825623,90.445722,Complete,2018,2110,3,4,2,2,South,Yes,No,12850000
+Navana Garden,Navana,Mohammadpur,23.763662,90.363409,Under Construction,2026,2157,3,3,3,7,North,Yes,No,10850000
+Assurance Residency,Assurance,Banani,23.800012,90.412091,Complete,2016,2314,4,4,3,4,South,No,Yes,19950000
+Sheltech Horizon,Sheltech,Gulshan,23.788179,90.402526,Complete,2018,2748,4,4,2,13,East,Yes,Yes,24850000
+Amin Mohammad Grand,Amin Mohammad,Jatrabari,23.710197,90.438919,Complete,2017,1731,3,4,2,4,North,Yes,No,6350000
+Eastern Housing Lake View,Eastern Housing,Motijheel,23.730346,90.413553,Complete,2024,1657,3,2,2,11,East,Yes,Yes,9800000
+Amin Mohammad Crest,Amin Mohammad,Banani,23.7893,90.399287,Complete,2011,1661,3,2,4,10,South,Yes,Yes,11500000
+Ranks FC Court,Ranks FC,Gulshan,23.792901,90.410245,Complete,2024,1306,3,2,4,11,East,Yes,Yes,10450000
+Sheltech Grand,Sheltech,Baridhara,23.810199,90.414782,Complete,2022,1292,3,3,3,2,East,Yes,Yes,11850000
+Sheltech Park View,Sheltech,Bashundhara R/A,23.82237,90.45559,Under Construction,2026,2138,3,2,2,8,South,Yes,Yes,12600000
+Sheltech Residency,Sheltech,Jatrabari,23.712872,90.438326,Complete,2009,2112,3,3,4,12,East,Yes,Yes,10400000
+Concord Green Heights,Concord,Mohammadpur,23.772172,90.361696,Complete,2022,1972,3,3,2,9,East,Yes,Yes,11650000
+Navana Horizon,Navana,Gulshan,23.800192,90.411625,Complete,2020,2084,4,4,4,4,South,Yes,No,18800000
+Assurance Horizon,Assurance,Dhanmondi,23.742828,90.373947,Under Construction,2029,2085,3,3,3,11,East,Yes,Yes,17250000
+Shanta Lake View,Shanta,Wari,23.716584,90.415901,Complete,2018,2120,3,3,3,7,South,Yes,Yes,11200000
+Navana Tower,Navana,Uttara,23.869568,90.378138,Under Construction,2029,1688,3,3,3,14,North,Yes,Yes,11250000
+Amin Mohammad Green Heights,Amin Mohammad,Motijheel,23.729393,90.415621,Complete,2015,1729,2,2,3,14,South,Yes,Yes,9500000
+Bashundhara Lake View,Bashundhara,Gulshan,23.78653,90.402145,Complete,2015,1561,3,3,3,2,South,No,Yes,13700000
+Sheltech Garden,Sheltech,Malibagh,23.742388,90.420953,Under Construction,2028,2121,3,4,2,14,North,Yes,No,9550000
+Eastern Housing Residency,Eastern Housing,Malibagh,23.74248,90.408906,Under Construction,2028,2199,4,4,3,1,South,Yes,Yes,10050000
+Jamuna Builders Park View,Jamuna Builders,Gulshan,23.790343,90.410957,Under Construction,2026,2495,3,2,3,14,South,Yes,Yes,18000000
+Sheltech Green Heights,Sheltech,Dhanmondi,23.74206,90.381038,Complete,2024,2399,4,4,2,13,South,Yes,No,20000000
+Eastern Housing Crest,Eastern Housing,Uttara,23.876186,90.376882,Complete,2009,1450,3,4,4,5,South,Yes,No,8550000
+Bashundhara Palace,Bashundhara,Gulshan,23.789035,90.408982,Complete,2010,2340,4,5,2,13,North,Yes,Yes,20200000
+Assurance Horizon,Assurance,Mohammadpur,23.768018,90.355051,Under Construction,2028,1656,4,4,4,2,East,Yes,No,8650000
+Tropical Homes Crest,Tropical Homes,Malibagh,23.748783,90.414008,Complete,2018,2443,3,3,2,4,North,Yes,Yes,10000000
+Amin Mohammad Horizon,Amin Mohammad,Malibagh,23.74944,90.406772,Complete,2013,2617,3,4,3,14,South,Yes,No,12650000
+Tropical Homes Grand,Tropical Homes,Wari,23.714255,90.415292,Complete,2021,1758,3,3,2,13,East,Yes,Yes,7150000
+Sheltech Tower,Sheltech,Mohammadpur,23.762262,90.354282,Complete,2019,1530,3,3,4,5,North,Yes,Yes,8500000
+BTI Crest,BTI,Badda,23.788106,90.425376,Under Construction,2028,2709,4,4,2,1,West,Yes,No,11650000
+Eastern Housing Garden,Eastern Housing,Khilgaon,23.746449,90.425318,Complete,2023,1580,2,2,3,13,North,Yes,Yes,7650000
+Amin Mohammad Horizon,Amin Mohammad,Motijheel,23.740424,90.422252,Complete,2010,1513,3,3,3,13,South,Yes,Yes,9000000
+BTI Skyline,BTI,Khilgaon,23.755175,90.42606,Under Construction,2026,2303,4,4,2,5,South,Yes,No,10000000
+Bashundhara Garden,Bashundhara,Motijheel,23.731244,90.413323,Complete,2010,2530,5,6,4,13,West,Yes,Yes,13250000
+Ranks FC Park View,Ranks FC,Jatrabari,23.706829,90.430083,Complete,2020,1336,3,3,3,14,South,Yes,No,5500000
+Sheltech Skyline,Sheltech,Malibagh,23.747267,90.408047,Complete,2019,2010,3,3,2,9,South,Yes,Yes,9950000
+Assurance Lake View,Assurance,Mirpur,23.809689,90.359609,Complete,2020,2249,4,4,4,10,South,Yes,No,11650000
+Concord Horizon,Concord,Bashundhara R/A,23.814241,90.444613,Complete,2008,2202,4,3,4,3,North,Yes,No,11550000
+Assurance Palace,Assurance,Bashundhara R/A,23.813581,90.456039,Complete,2016,1883,3,2,2,3,West,No,No,10950000
+Concord Horizon,Concord,Badda,23.773143,90.431872,Complete,2011,1356,2,2,4,3,East,No,No,6450000
+Tropical Homes Lake View,Tropical Homes,Gulshan,23.786793,90.404413,Complete,2025,2250,3,3,2,14,South,Yes,Yes,19100000
+Sheltech Skyline,Sheltech,Gulshan,23.799264,90.414467,Complete,2018,2028,4,4,3,10,South,No,Yes,17750000
+Bashundhara Horizon,Bashundhara,Khilgaon,23.745343,90.432966,Complete,2011,1387,2,2,2,1,South,Yes,No,5650000
+Sheltech Skyline,Sheltech,Gulshan,23.787617,90.41017,Complete,2011,1370,2,3,3,5,East,Yes,Yes,10900000
+Shanta Palace,Shanta,Motijheel,23.739372,90.418207,Complete,2012,1461,2,2,2,8,West,Yes,Yes,8200000
+Amin Mohammad Grand,Amin Mohammad,Uttara,23.875724,90.372097,Complete,2010,2662,4,5,4,8,North,Yes,Yes,14650000
+BTI Garden,BTI,Baridhara,23.79902,90.426215,Complete,2008,1688,2,2,3,8,South,Yes,Yes,14950000
+Rupayan Garden,Rupayan,Banani,23.787684,90.406934,Under Construction,2026,1750,3,3,3,9,East,Yes,Yes,13900000
+Concord Garden,Concord,Uttara,23.877164,90.379365,Complete,2010,1506,3,3,3,3,South,Yes,No,10350000
+Concord Palace,Concord,Jatrabari,23.702758,90.42699,Under Construction,2027,2781,4,3,4,7,South,No,No,11350000
+Bashundhara Lake View,Bashundhara,Mirpur,23.797569,90.36368,Complete,2016,1435,3,3,3,14,South,Yes,Yes,7550000
+Ranks FC Residency,Ranks FC,Motijheel,23.7294,90.409619,Under Construction,2029,1476,3,4,3,12,East,Yes,No,6950000
+Navana Crest,Navana,Bashundhara R/A,23.819348,90.45535,Complete,2021,1784,4,4,3,8,South,Yes,Yes,11400000
+BTI Garden,BTI,Mirpur,23.80389,90.369547,Under Construction,2026,1777,2,2,2,6,South,Yes,No,8300000
+Jamuna Builders Park View,Jamuna Builders,Uttara,23.882183,90.372081,Complete,2013,1690,3,3,2,9,East,Yes,Yes,10350000
+Concord Palace,Concord,Banani,23.794909,90.399543,Complete,2008,2411,3,4,3,6,West,Yes,No,16950000
+Ranks FC Lake View,Ranks FC,Mirpur,23.797397,90.360463,Under Construction,2028,2086,3,2,3,7,West,Yes,No,7900000
+Bashundhara Residency,Bashundhara,Malibagh,23.741613,90.415542,Complete,2015,2094,3,4,4,12,East,Yes,Yes,10400000
+Sheltech Court,Sheltech,Mohammadpur,23.768744,90.357042,Complete,2009,2007,3,3,3,5,South,Yes,Yes,10300000
+Rupayan Grand,Rupayan,Mohammadpur,23.767191,90.355861,Complete,2024,2646,5,6,3,13,North,Yes,Yes,14950000
+Navana Tower,Navana,Gulshan,23.78975,90.412946,Complete,2010,1755,3,2,2,4,East,Yes,Yes,13300000
+Amin Mohammad Lake View,Amin Mohammad,Mirpur,23.808833,90.358807,Complete,2008,1298,3,3,4,1,West,Yes,Yes,5250000
+Tropical Homes Garden,Tropical Homes,Wari,23.719343,90.415917,Under Construction,2028,1362,2,2,4,9,North,Yes,Yes,5050000
+Navana Horizon,Navana,Khilgaon,23.754938,90.424338,Under Construction,2028,1720,3,3,4,8,North,Yes,No,7050000
+Ranks FC Court,Ranks FC,Rampura,23.75301,90.427318,Under Construction,2027,1841,4,4,3,2,South,Yes,No,7550000
+Concord Grand,Concord,Mirpur,23.808286,90.368451,Complete,2010,1937,3,3,4,12,East,No,No,9300000
+Concord Garden,Concord,Mirpur,23.809602,90.36645,Under Construction,2029,2095,4,3,2,8,North,Yes,Yes,9750000
+Ranks FC Skyline,Ranks FC,Gulshan,23.793206,90.413974,Complete,2022,1255,3,3,2,3,North,Yes,Yes,9100000
+BTI Residency,BTI,Uttara,23.872579,90.384286,Complete,2019,1925,4,3,4,7,East,Yes,Yes,12850000
+Bashundhara Grand,Bashundhara,Khilgaon,23.750727,90.434395,Under Construction,2027,1935,3,3,4,8,South,Yes,No,8300000
+Shanta Palace,Shanta,Wari,23.722752,90.421672,Complete,2015,1623,3,3,2,5,East,Yes,Yes,8150000
+Sheltech Crest,Sheltech,Badda,23.773889,90.41871,Under Construction,2027,2690,4,4,3,12,South,Yes,No,13200000
+Sheltech Green Heights,Sheltech,Khilgaon,23.745291,90.424944,Under Construction,2029,1747,3,3,2,14,North,No,Yes,6900000
+Assurance Tower,Assurance,Dhanmondi,23.753929,90.377949,Under Construction,2027,1890,3,4,3,5,East,Yes,Yes,14500000
+Tropical Homes Green Heights,Tropical Homes,Motijheel,23.734582,90.415851,Under Construction,2026,1894,3,4,3,10,North,Yes,No,8600000
+Assurance Crest,Assurance,Gulshan,23.796594,90.405401,Under Construction,2026,1367,3,3,2,4,South,Yes,Yes,11400000
+Assurance Lake View,Assurance,Dhanmondi,23.752571,90.368917,Under Construction,2029,2471,3,3,2,5,South,Yes,Yes,18000000
+Jamuna Builders Tower,Jamuna Builders,Khilgaon,23.752773,90.42574,Under Construction,2029,1643,3,3,2,10,South,Yes,Yes,6400000
+Ranks FC Green Heights,Ranks FC,Wari,23.713452,90.410513,Under Construction,2026,1847,3,3,2,5,East,Yes,Yes,8450000
+Rupayan Crest,Rupayan,Jatrabari,23.702758,90.426396,Under Construction,2026,1810,2,2,2,6,North,Yes,Yes,6800000
+Navana Horizon,Navana,Mirpur,23.812076,90.37077,Under Construction,2029,2111,3,3,3,1,North,Yes,No,8550000
+Jamuna Builders Court,Jamuna Builders,Rampura,23.76579,90.43239,Under Construction,2028,1907,4,4,3,12,North,Yes,No,6750000
+Sheltech Grand,Sheltech,Badda,23.785233,90.425059,Under Construction,2028,2121,4,4,3,14,South,Yes,No,10350000
+Bashundhara Palace,Bashundhara,Banani,23.794184,90.403512,Under Construction,2029,2538,3,3,2,8,East,Yes,Yes,19200000
+Eastern Housing Palace,Eastern Housing,Motijheel,23.725935,90.42184,Complete,2016,2020,3,4,2,4,West,Yes,Yes,10200000
+Shanta Crest,Shanta,Bashundhara R/A,23.812552,90.456728,Under Construction,2027,1718,4,5,3,9,East,Yes,No,9400000
+Eastern Housing Skyline,Eastern Housing,Baridhara,23.799545,90.419196,Under Construction,2028,1698,3,3,4,14,West,Yes,Yes,13100000
+Amin Mohammad Lake View,Amin Mohammad,Banani,23.788851,90.396622,Complete,2010,1440,3,3,3,10,South,Yes,Yes,11100000
+Navana Lake View,Navana,Malibagh,23.746845,90.409477,Under Construction,2026,2237,4,4,2,14,North,Yes,Yes,10900000
+Amin Mohammad Palace,Amin Mohammad,Rampura,23.76299,90.424615,Under Construction,2027,1918,3,2,3,9,North,Yes,No,8450000
+Amin Mohammad Palace,Amin Mohammad,Motijheel,23.735442,90.41893,Complete,2015,1707,3,3,2,5,East,Yes,No,8550000
+Rupayan Tower,Rupayan,Badda,23.785369,90.425001,Under Construction,2029,2075,3,3,2,4,South,Yes,Yes,10150000
+Navana Residency,Navana,Baridhara,23.803473,90.41993,Complete,2013,2546,4,4,4,1,South,Yes,Yes,21800000
+Shanta Garden,Shanta,Baridhara,23.807406,90.421418,Complete,2022,2181,3,2,4,14,South,Yes,Yes,23350000
+Sheltech Residency,Sheltech,Jatrabari,23.706977,90.432401,Under Construction,2028,2579,4,3,3,14,North,No,No,10000000
+Sheltech Crest,Sheltech,Banani,23.799118,90.404481,Complete,2009,2426,4,4,2,12,East,Yes,Yes,20200000
+Amin Mohammad Garden,Amin Mohammad,Rampura,23.758536,90.431767,Complete,2021,2133,3,3,3,6,East,Yes,No,8800000
+Rupayan Residency,Rupayan,Mirpur,23.800417,90.364183,Complete,2012,2446,3,4,3,12,North,Yes,Yes,11800000
+Navana Court,Navana,Mohammadpur,23.772212,90.355325,Complete,2011,1826,3,2,3,2,South,Yes,Yes,9550000
+Rupayan Skyline,Rupayan,Jatrabari,23.704076,90.437117,Under Construction,2028,2452,3,3,4,11,West,Yes,Yes,9850000
+Ranks FC Skyline,Ranks FC,Bashundhara R/A,23.812522,90.447837,Complete,2018,1927,3,3,2,7,West,Yes,Yes,10100000
+Eastern Housing Tower,Eastern Housing,Banani,23.793468,90.412147,Complete,2008,2798,3,3,3,10,South,Yes,Yes,22900000
+Jamuna Builders Garden,Jamuna Builders,Jatrabari,23.713458,90.431714,Complete,2023,2402,3,3,2,2,South,Yes,Yes,10900000
+Navana Palace,Navana,Dhanmondi,23.739188,90.377042,Complete,2013,2157,3,2,2,3,North,Yes,No,16550000
+Eastern Housing Court,Eastern Housing,Dhanmondi,23.748931,90.378607,Complete,2015,2792,4,4,2,2,South,Yes,No,21500000
+Eastern Housing Palace,Eastern Housing,Khilgaon,23.756145,90.428078,Complete,2019,1538,3,3,2,5,South,Yes,Yes,6850000
+Tropical Homes Horizon,Tropical Homes,Banani,23.794755,90.403478,Under Construction,2026,2451,3,3,2,7,South,No,Yes,17750000
+Rupayan Skyline,Rupayan,Rampura,23.765626,90.421501,Complete,2021,1747,3,4,4,14,East,Yes,Yes,9600000
+Amin Mohammad Tower,Amin Mohammad,Khilgaon,23.7455,90.428211,Complete,2022,2481,4,4,2,6,South,Yes,No,10150000
+Rupayan Lake View,Rupayan,Uttara,23.880137,90.384875,Under Construction,2026,1420,2,3,3,5,North,Yes,Yes,8100000
+BTI Park View,BTI,Dhanmondi,23.753019,90.369528,Complete,2018,1593,3,3,4,9,South,Yes,Yes,14900000
+Concord Crest,Concord,Badda,23.786343,90.423088,Under Construction,2027,2033,3,4,3,8,North,Yes,No,8900000
+Tropical Homes Garden,Tropical Homes,Jatrabari,23.713698,90.436029,Under Construction,2029,2203,3,4,2,13,North,Yes,No,7900000
+BTI Tower,BTI,Mohammadpur,23.764328,90.358191,Complete,2019,1800,3,4,3,1,East,Yes,Yes,9800000
+Concord Garden,Concord,Gulshan,23.799023,90.400937,Under Construction,2027,2508,4,4,3,7,North,Yes,Yes,20150000
+Shanta Lake View,Shanta,Dhanmondi,23.745853,90.383392,Complete,2020,2271,4,4,3,4,South,Yes,Yes,19800000
+Assurance Court,Assurance,Jatrabari,23.713191,90.433749,Complete,2020,2393,4,4,4,12,East,Yes,Yes,11450000
+Ranks FC Residency,Ranks FC,Rampura,23.761306,90.41888,Complete,2025,2714,3,3,2,2,East,Yes,Yes,12100000
+Eastern Housing Crest,Eastern Housing,Banani,23.793181,90.39954,Complete,2024,2342,4,3,3,3,East,Yes,Yes,17550000
+Assurance Grand,Assurance,Bashundhara R/A,23.811526,90.449951,Complete,2011,1667,3,2,3,2,South,Yes,Yes,10250000
+Amin Mohammad Lake View,Amin Mohammad,Dhanmondi,23.739575,90.37075,Under Construction,2028,2391,3,3,2,9,West,Yes,Yes,16000000
+Amin Mohammad Horizon,Amin Mohammad,Khilgaon,23.743333,90.424132,Complete,2017,2252,4,5,3,10,North,Yes,No,9350000
+Assurance Garden,Assurance,Bashundhara R/A,23.826647,90.458803,Complete,2018,1494,2,3,2,3,South,No,Yes,9500000
+Bashundhara Grand,Bashundhara,Rampura,23.7668,90.420386,Under Construction,2028,2381,3,4,3,8,East,Yes,No,10250000
+Bashundhara Skyline,Bashundhara,Motijheel,23.739557,90.412662,Under Construction,2029,2685,4,3,2,5,North,Yes,Yes,15400000
+Jamuna Builders Garden,Jamuna Builders,Malibagh,23.751009,90.412549,Complete,2011,1664,2,2,4,1,North,Yes,Yes,7000000
+Shanta Park View,Shanta,Jatrabari,23.706137,90.439116,Complete,2008,2413,3,3,2,1,West,Yes,No,9850000
+Navana Park View,Navana,Malibagh,23.748815,90.405941,Under Construction,2026,2552,5,5,4,12,North,Yes,Yes,13050000
+Rupayan Lake View,Rupayan,Rampura,23.76118,90.429986,Under Construction,2028,2757,5,4,3,2,East,Yes,Yes,11950000
+Concord Residency,Concord,Baridhara,23.797094,90.424495,Complete,2021,1384,3,4,3,4,East,Yes,Yes,13200000
+Bashundhara Residency,Bashundhara,Khilgaon,23.754915,90.42289,Under Construction,2029,2624,4,4,3,14,South,Yes,No,11950000
+Amin Mohammad Park View,Amin Mohammad,Mirpur,23.799324,90.373041,Complete,2024,2396,3,2,3,7,South,Yes,No,11750000
+Ranks FC Skyline,Ranks FC,Mohammadpur,23.761416,90.362765,Complete,2017,1728,3,4,4,4,South,Yes,No,8300000
+Assurance Crest,Assurance,Malibagh,23.74437,90.412493,Complete,2020,2125,3,3,2,7,East,Yes,Yes,10700000
+Sheltech Skyline,Sheltech,Khilgaon,23.751555,90.421224,Complete,2012,1844,3,3,2,13,East,Yes,No,8150000
+Eastern Housing Green Heights,Eastern Housing,Mohammadpur,23.758677,90.35553,Complete,2017,2280,4,4,3,3,South,Yes,Yes,11550000
+Amin Mohammad Palace,Amin Mohammad,Rampura,23.767047,90.431592,Complete,2014,2444,4,5,2,9,South,Yes,Yes,9750000
+Jamuna Builders Park View,Jamuna Builders,Motijheel,23.730348,90.411584,Complete,2018,2041,4,3,4,7,West,Yes,Yes,9500000
+Rupayan Skyline,Rupayan,Gulshan,23.80037,90.403568,Under Construction,2029,2418,3,3,4,6,South,Yes,Yes,20450000
+Ranks FC Crest,Ranks FC,Uttara,23.878075,90.384147,Under Construction,2028,1371,2,2,3,1,South,No,Yes,6900000
+Navana Court,Navana,Rampura,23.757342,90.422722,Complete,2023,1774,3,3,3,11,North,No,Yes,7900000
+Concord Skyline,Concord,Mohammadpur,23.761203,90.362701,Under Construction,2026,1394,2,2,3,11,North,Yes,Yes,7700000
+Tropical Homes Palace,Tropical Homes,Mirpur,23.797556,90.365321,Complete,2023,2625,4,3,2,13,North,Yes,Yes,12650000
+Ranks FC Crest,Ranks FC,Rampura,23.760704,90.425051,Under Construction,2028,1298,3,3,2,8,North,Yes,No,5000000
+Concord Garden,Concord,Malibagh,23.75568,90.409036,Under Construction,2028,2374,3,2,2,2,West,Yes,Yes,10150000
+Bashundhara Crest,Bashundhara,Uttara,23.87916,90.387342,Complete,2023,2012,3,3,2,10,East,Yes,Yes,13550000
+Concord Residency,Concord,Uttara,23.870504,90.377327,Under Construction,2029,1408,3,3,2,3,North,Yes,No,8200000
+Amin Mohammad Court,Amin Mohammad,Banani,23.798305,90.404392,Under Construction,2029,2718,4,3,3,2,East,No,Yes,18050000
+Concord Grand,Concord,Malibagh,23.745303,90.411358,Under Construction,2026,2613,4,4,2,4,South,Yes,Yes,12000000
+Rupayan Skyline,Rupayan,Khilgaon,23.747858,90.431803,Under Construction,2028,1837,3,3,4,10,South,No,No,7250000
+Amin Mohammad Grand,Amin Mohammad,Uttara,23.869648,90.381466,Complete,2019,2182,3,3,3,2,South,Yes,No,13650000
+Jamuna Builders Park View,Jamuna Builders,Uttara,23.878936,90.374314,Complete,2020,1535,3,3,2,4,South,Yes,Yes,10400000
+Sheltech Green Heights,Sheltech,Dhanmondi,23.752011,90.380842,Complete,2011,1275,2,2,4,7,West,Yes,Yes,9550000
+Eastern Housing Horizon,Eastern Housing,Baridhara,23.797329,90.423268,Complete,2013,2517,5,4,3,13,South,No,Yes,21550000
+Eastern Housing Palace,Eastern Housing,Rampura,23.754782,90.419118,Complete,2023,1877,3,2,2,13,South,Yes,Yes,9400000
+Amin Mohammad Palace,Amin Mohammad,Khilgaon,23.754657,90.428546,Under Construction,2026,2753,5,5,4,1,South,Yes,No,9200000
+Navana Crest,Navana,Badda,23.777977,90.423977,Under Construction,2029,1938,3,3,3,6,North,No,Yes,8250000
+Amin Mohammad Park View,Amin Mohammad,Uttara,23.871001,90.377016,Complete,2012,2051,3,3,3,6,South,No,Yes,12350000
+Concord Tower,Concord,Mohammadpur,23.767883,90.35716,Complete,2021,1919,3,3,3,7,South,Yes,Yes,10900000
+Navana Skyline,Navana,Khilgaon,23.74661,90.433466,Complete,2014,2271,4,4,3,4,South,Yes,Yes,10250000
+Sheltech Residency,Sheltech,Baridhara,23.810786,90.422718,Complete,2012,2091,4,5,2,7,South,Yes,Yes,18450000
+Eastern Housing Garden,Eastern Housing,Jatrabari,23.711114,90.42943,Complete,2010,2716,4,4,4,14,North,Yes,No,10900000
+Concord Lake View,Concord,Malibagh,23.744938,90.420962,Complete,2016,2287,3,2,2,1,North,Yes,No,11350000
+Shanta Garden,Shanta,Mirpur,23.811486,90.363753,Under Construction,2027,2771,4,4,2,13,East,Yes,Yes,14700000
+Ranks FC Garden,Ranks FC,Banani,23.792538,90.405815,Complete,2013,2337,4,4,2,12,South,Yes,Yes,18900000
+Navana Green Heights,Navana,Mirpur,23.805038,90.370133,Complete,2011,1579,3,4,3,10,South,Yes,Yes,8050000
+Bashundhara Court,Bashundhara,Malibagh,23.750917,90.416842,Under Construction,2029,2820,4,3,3,6,East,Yes,Yes,13350000
+Eastern Housing Palace,Eastern Housing,Rampura,23.757823,90.419206,Complete,2019,1894,3,2,4,1,North,Yes,Yes,7900000
+Navana Grand,Navana,Banani,23.786372,90.400759,Under Construction,2026,1305,3,4,2,3,South,Yes,Yes,10050000
+BTI Garden,BTI,Khilgaon,23.746913,90.432134,Complete,2011,2748,4,3,2,11,South,Yes,Yes,13150000
+Tropical Homes Park View,Tropical Homes,Mohammadpur,23.771958,90.364127,Complete,2024,2519,4,4,2,4,South,Yes,Yes,11900000
+BTI Horizon,BTI,Badda,23.780602,90.432221,Complete,2020,2275,3,3,3,14,South,Yes,Yes,12700000
+Tropical Homes Skyline,Tropical Homes,Mohammadpur,23.760129,90.35805,Complete,2017,2675,5,5,3,3,East,Yes,Yes,12550000
+Jamuna Builders Tower,Jamuna Builders,Jatrabari,23.716076,90.43359,Complete,2025,1353,3,3,4,12,North,Yes,Yes,5700000
+Jamuna Builders Palace,Jamuna Builders,Dhanmondi,23.744321,90.37959,Complete,2012,1763,3,3,3,11,East,Yes,Yes,12750000
+Bashundhara Park View,Bashundhara,Banani,23.797058,90.399945,Under Construction,2026,1861,3,4,3,1,East,Yes,Yes,12700000
+Eastern Housing Horizon,Eastern Housing,Dhanmondi,23.746282,90.371899,Under Construction,2028,2252,3,4,2,4,South,Yes,Yes,15250000
+Rupayan Palace,Rupayan,Gulshan,23.791092,90.407242,Complete,2011,1281,2,2,3,5,South,Yes,Yes,10100000
+Tropical Homes Palace,Tropical Homes,Rampura,23.76771,90.41865,Under Construction,2026,1421,2,2,2,13,South,Yes,Yes,6100000
+Rupayan Tower,Rupayan,Rampura,23.763607,90.42927,Under Construction,2029,2034,4,4,2,5,North,Yes,Yes,8500000
+Ranks FC Residency,Ranks FC,Gulshan,23.787651,90.40446,Complete,2019,2296,4,4,3,11,South,Yes,Yes,19100000
+Amin Mohammad Park View,Amin Mohammad,Mohammadpur,23.763354,90.360072,Under Construction,2027,2785,5,6,4,7,North,Yes,Yes,12050000
+BTI Green Heights,BTI,Gulshan,23.788352,90.402212,Under Construction,2029,1358,2,2,2,1,East,Yes,Yes,11600000
+Sheltech Green Heights,Sheltech,Bashundhara R/A,23.813225,90.457669,Complete,2022,1491,2,3,2,14,West,Yes,Yes,9250000
+Concord Skyline,Concord,Mirpur,23.806177,90.36442,Complete,2015,2817,3,2,2,9,South,No,Yes,14600000
+Assurance Garden,Assurance,Mohammadpur,23.769677,90.353391,Complete,2015,1911,3,3,4,5,South,Yes,Yes,10150000
+Navana Palace,Navana,Motijheel,23.730499,90.41503,Complete,2022,2622,4,4,3,14,West,Yes,No,12950000
+Concord Lake View,Concord,Mirpur,23.803409,90.361335,Under Construction,2028,2692,5,6,3,10,South,Yes,No,13400000
+Sheltech Grand,Sheltech,Mohammadpur,23.75906,90.358698,Under Construction,2026,1808,3,3,4,3,South,Yes,No,8200000
+Sheltech Grand,Sheltech,Uttara,23.870703,90.375012,Complete,2022,1665,3,2,3,8,South,No,Yes,10450000
+Rupayan Residency,Rupayan,Khilgaon,23.748299,90.434359,Complete,2008,2090,3,3,4,1,North,Yes,No,8250000
+Amin Mohammad Lake View,Amin Mohammad,Mohammadpur,23.767632,90.357884,Under Construction,2026,2482,4,3,3,4,South,Yes,Yes,10950000
+Ranks FC Horizon,Ranks FC,Jatrabari,23.713463,90.436011,Under Construction,2027,2052,3,3,3,2,South,Yes,Yes,8300000
+Ranks FC Park View,Ranks FC,Gulshan,23.795282,90.400669,Complete,2016,2676,4,3,3,1,North,Yes,Yes,18900000
+Rupayan Horizon,Rupayan,Gulshan,23.791589,90.405312,Complete,2010,1972,3,3,3,13,South,Yes,No,16700000
+Shanta Lake View,Shanta,Mirpur,23.797371,90.365919,Complete,2025,2360,3,3,2,3,South,No,Yes,11750000
+BTI Skyline,BTI,Jatrabari,23.70358,90.427647,Under Construction,2026,1762,3,3,2,6,South,Yes,No,8350000
+Amin Mohammad Tower,Amin Mohammad,Motijheel,23.735031,90.412146,Complete,2011,1335,2,2,4,1,West,Yes,No,6600000
+Tropical Homes Park View,Tropical Homes,Motijheel,23.726647,90.42235,Complete,2023,1688,3,3,2,2,North,Yes,Yes,9500000
+Eastern Housing Garden,Eastern Housing,Gulshan,23.793861,90.402278,Complete,2022,1312,3,4,3,12,North,Yes,Yes,10800000
+Amin Mohammad Court,Amin Mohammad,Bashundhara R/A,23.81741,90.456704,Complete,2019,2421,4,5,3,5,West,Yes,No,13650000
+Ranks FC Green Heights,Ranks FC,Badda,23.781377,90.422914,Complete,2025,2157,4,4,4,11,South,Yes,No,9350000
+Tropical Homes Green Heights,Tropical Homes,Uttara,23.876764,90.381314,Complete,2019,2117,4,4,3,13,West,Yes,Yes,12350000
+Bashundhara Garden,Bashundhara,Bashundhara R/A,23.821511,90.45012,Complete,2014,1825,4,4,2,9,South,Yes,Yes,11550000
+Sheltech Lake View,Sheltech,Gulshan,23.794136,90.41454,Under Construction,2027,1307,2,2,3,6,East,Yes,Yes,9800000
+BTI Horizon,BTI,Bashundhara R/A,23.815734,90.450035,Under Construction,2027,1669,3,2,2,11,East,Yes,No,9650000
+Sheltech Green Heights,Sheltech,Khilgaon,23.753524,90.431415,Complete,2021,2609,3,3,3,5,East,No,No,11000000
+Assurance Skyline,Assurance,Khilgaon,23.758229,90.427846,Complete,2023,1774,3,4,3,6,South,No,No,8600000
+Concord Horizon,Concord,Rampura,23.756462,90.430265,Complete,2017,2204,4,3,3,3,East,Yes,No,10800000
+Amin Mohammad Garden,Amin Mohammad,Badda,23.778703,90.433654,Under Construction,2027,2776,4,4,2,3,South,No,No,9800000
+BTI Green Heights,BTI,Motijheel,23.733844,90.42087,Complete,2012,1744,3,3,2,5,East,Yes,Yes,9500000
+Shanta Horizon,Shanta,Banani,23.801359,90.398664,Complete,2020,2054,3,3,2,12,South,Yes,Yes,21750000
+Ranks FC Crest,Ranks FC,Bashundhara R/A,23.817017,90.451687,Complete,2013,2473,3,4,3,11,West,No,Yes,12750000
+Rupayan Skyline,Rupayan,Motijheel,23.73682,90.424568,Under Construction,2026,1676,4,4,4,2,South,Yes,No,8950000
+Assurance Green Heights,Assurance,Rampura,23.755852,90.427335,Complete,2024,2427,3,2,3,8,East,No,No,11600000
+BTI Crest,BTI,Gulshan,23.786046,90.409921,Under Construction,2026,2261,3,3,2,2,East,Yes,Yes,18050000
+Sheltech Grand,Sheltech,Jatrabari,23.707606,90.431859,Complete,2019,2711,4,4,3,10,North,Yes,Yes,12300000
+Assurance Green Heights,Assurance,Khilgaon,23.747008,90.436429,Under Construction,2029,2562,4,4,2,3,East,Yes,No,11200000
+Shanta Tower,Shanta,Gulshan,23.797075,90.409264,Complete,2017,2609,4,3,3,3,East,Yes,Yes,22900000
+Eastern Housing Skyline,Eastern Housing,Mirpur,23.800193,90.365571,Complete,2015,2421,3,4,2,5,South,Yes,Yes,10750000
+Concord Court,Concord,Uttara,23.881334,90.383535,Under Construction,2027,2740,4,5,4,5,South,Yes,Yes,18550000
+Shanta Residency,Shanta,Malibagh,23.749947,90.415735,Complete,2008,2439,4,4,3,1,North,Yes,No,11750000
+Jamuna Builders Palace,Jamuna Builders,Uttara,23.882771,90.377322,Complete,2018,1779,3,3,4,5,South,Yes,Yes,10150000
+Assurance Skyline,Assurance,Banani,23.799804,90.401516,Under Construction,2026,2459,4,3,2,4,East,Yes,Yes,19050000
+BTI Horizon,BTI,Jatrabari,23.711099,90.430714,Under Construction,2029,1619,3,3,2,12,South,Yes,No,6600000
+Ranks FC Court,Ranks FC,Malibagh,23.7476,90.413507,Complete,2020,2229,4,3,3,12,North,Yes,No,10350000
+Assurance Horizon,Assurance,Khilgaon,23.74759,90.431427,Under Construction,2027,2102,4,3,3,8,North,Yes,No,8900000
+Jamuna Builders Park View,Jamuna Builders,Dhanmondi,23.748223,90.379758,Complete,2017,1384,3,2,3,12,South,Yes,Yes,10950000
+BTI Horizon,BTI,Gulshan,23.78527,90.408803,Complete,2015,1631,3,3,2,6,South,Yes,Yes,15150000
+BTI Garden,BTI,Wari,23.717618,90.418452,Under Construction,2029,1333,3,3,3,6,South,Yes,No,5950000
+Rupayan Lake View,Rupayan,Uttara,23.871259,90.382637,Complete,2017,2381,4,3,3,13,North,Yes,Yes,16150000
+Sheltech Residency,Sheltech,Khilgaon,23.752249,90.433071,Under Construction,2026,2359,4,5,2,12,North,No,Yes,10500000
+Amin Mohammad Green Heights,Amin Mohammad,Khilgaon,23.75173,90.422689,Complete,2019,2632,4,4,2,3,South,Yes,No,10700000
+Sheltech Crest,Sheltech,Rampura,23.765138,90.425581,Under Construction,2027,1259,2,3,4,5,South,Yes,Yes,5900000
+Amin Mohammad Horizon,Amin Mohammad,Khilgaon,23.75622,90.436948,Under Construction,2029,2493,4,4,3,1,West,Yes,Yes,8650000
+Ranks FC Park View,Ranks FC,Baridhara,23.80078,90.418408,Under Construction,2029,1778,2,3,4,1,East,Yes,Yes,13300000
+BTI Tower,BTI,Badda,23.785104,90.432351,Under Construction,2026,2450,4,4,3,3,West,Yes,No,10950000
+Bashundhara Crest,Bashundhara,Baridhara,23.805752,90.416286,Complete,2013,2746,5,6,2,14,South,Yes,Yes,26650000
+Navana Tower,Navana,Dhanmondi,23.744125,90.37994,Complete,2020,2341,4,4,4,2,North,Yes,Yes,19700000
+Shanta Horizon,Shanta,Khilgaon,23.75891,90.42844,Complete,2014,2821,4,3,3,8,North,Yes,No,12050000
+Bashundhara Horizon,Bashundhara,Dhanmondi,23.750851,90.378007,Under Construction,2026,2549,5,6,3,13,East,Yes,Yes,19900000
+Sheltech Residency,Sheltech,Khilgaon,23.756286,90.422001,Under Construction,2028,2164,3,3,3,6,North,Yes,No,8750000
+Amin Mohammad Green Heights,Amin Mohammad,Mohammadpur,23.769335,90.364128,Complete,2015,2281,4,4,3,10,South,Yes,Yes,10450000
+BTI Horizon,BTI,Banani,23.796454,90.405091,Complete,2015,2044,4,4,3,3,East,Yes,Yes,16600000
+Jamuna Builders Residency,Jamuna Builders,Khilgaon,23.758062,90.424512,Complete,2019,2666,4,4,2,7,South,Yes,No,9400000
+Ranks FC Residency,Ranks FC,Wari,23.714539,90.418626,Under Construction,2029,2605,3,3,2,13,East,Yes,No,10700000
+Assurance Green Heights,Assurance,Malibagh,23.741911,90.40748,Under Construction,2026,2837,4,5,3,10,South,Yes,Yes,14600000
+BTI Crest,BTI,Mohammadpur,23.758872,90.354769,Under Construction,2027,1953,3,3,2,3,South,No,Yes,9900000
+Tropical Homes Crest,Tropical Homes,Rampura,23.761467,90.417978,Complete,2020,1438,3,3,4,14,South,Yes,No,7100000
+Sheltech Palace,Sheltech,Gulshan,23.786177,90.408264,Complete,2018,2502,4,5,3,12,North,Yes,No,21050000
+Eastern Housing Lake View,Eastern Housing,Dhanmondi,23.747484,90.370709,Complete,2020,2284,4,5,2,12,North,Yes,Yes,19050000
+Tropical Homes Palace,Tropical Homes,Rampura,23.7593,90.42749,Under Construction,2026,1649,4,4,2,1,South,Yes,Yes,6150000
+Shanta Horizon,Shanta,Badda,23.778052,90.425292,Complete,2017,2529,5,4,2,3,South,Yes,No,13600000
+Amin Mohammad Lake View,Amin Mohammad,Gulshan,23.789466,90.41091,Complete,2023,1587,3,2,3,9,South,Yes,Yes,15300000
+Concord Grand,Concord,Wari,23.722591,90.414519,Complete,2016,1807,3,3,2,9,North,No,Yes,8400000
+Concord Lake View,Concord,Malibagh,23.747732,90.406732,Complete,2018,1466,3,3,3,8,South,Yes,No,7100000
+Eastern Housing Crest,Eastern Housing,Jatrabari,23.711107,90.428503,Under Construction,2027,2816,4,4,4,9,East,Yes,Yes,10800000
+BTI Lake View,BTI,Mohammadpur,23.759139,90.353103,Under Construction,2029,2822,5,6,3,12,East,Yes,Yes,14500000
+Bashundhara Court,Bashundhara,Wari,23.725281,90.411781,Under Construction,2026,1992,4,3,4,14,East,Yes,Yes,9550000
+Concord Green Heights,Concord,Motijheel,23.72509,90.421668,Complete,2021,1691,4,5,4,1,South,Yes,Yes,10550000
+Amin Mohammad Green Heights,Amin Mohammad,Bashundhara R/A,23.813447,90.453728,Complete,2021,1758,3,3,3,4,East,Yes,Yes,10400000
+BTI Garden,BTI,Khilgaon,23.745184,90.435697,Under Construction,2027,2658,4,4,2,6,East,Yes,Yes,12400000
+Navana Court,Navana,Gulshan,23.793663,90.401133,Complete,2009,1413,2,2,2,12,South,Yes,Yes,11350000
+Eastern Housing Park View,Eastern Housing,Rampura,23.758993,90.418041,Complete,2008,1424,2,2,2,4,South,Yes,No,5900000
+Concord Grand,Concord,Malibagh,23.745883,90.414605,Complete,2023,2107,3,4,4,8,North,No,Yes,10300000
+Bashundhara Court,Bashundhara,Bashundhara R/A,23.81713,90.45559,Complete,2017,1572,3,3,2,14,South,Yes,Yes,9600000
+Ranks FC Park View,Ranks FC,Gulshan,23.789767,90.403751,Complete,2013,2064,3,3,2,4,South,Yes,Yes,16750000
+Eastern Housing Park View,Eastern Housing,Banani,23.791222,90.410995,Complete,2012,1509,3,2,2,7,North,Yes,Yes,9300000
+Tropical Homes Lake View,Tropical Homes,Rampura,23.764029,90.42599,Under Construction,2028,1569,3,3,2,6,North,Yes,No,5450000
+Shanta Grand,Shanta,Mirpur,23.80305,90.365509,Under Construction,2028,2609,4,4,2,10,East,Yes,Yes,11650000
+Bashundhara Park View,Bashundhara,Badda,23.784011,90.422201,Complete,2019,2806,4,3,3,6,East,Yes,No,12400000
+Amin Mohammad Crest,Amin Mohammad,Malibagh,23.755836,90.413095,Under Construction,2027,1595,3,3,2,2,North,Yes,Yes,6700000
+Assurance Horizon,Assurance,Banani,23.789963,90.398786,Under Construction,2027,1870,3,2,4,6,South,Yes,Yes,15600000
+Rupayan Residency,Rupayan,Badda,23.777486,90.425236,Complete,2018,2114,3,3,3,7,South,Yes,Yes,10150000
+Navana Horizon,Navana,Khilgaon,23.753241,90.423836,Complete,2022,2791,4,4,2,12,North,Yes,No,12750000
+Shanta Crest,Shanta,Wari,23.716212,90.423603,Complete,2011,2057,4,5,3,2,South,Yes,Yes,10450000
+Ranks FC Horizon,Ranks FC,Malibagh,23.741194,90.417817,Complete,2016,2770,4,5,2,7,South,Yes,No,12000000
+Shanta Green Heights,Shanta,Gulshan,23.785449,90.412116,Complete,2019,1358,3,2,2,4,East,Yes,Yes,12450000
+Tropical Homes Court,Tropical Homes,Bashundhara R/A,23.825825,90.460456,Complete,2014,2846,4,4,4,12,South,Yes,No,16100000
+BTI Residency,BTI,Wari,23.711922,90.42009,Under Construction,2029,2746,4,5,2,10,North,Yes,No,13600000
+Concord Residency,Concord,Bashundhara R/A,23.81912,90.454205,Under Construction,2026,2623,5,6,2,3,East,Yes,No,13150000
+Assurance Tower,Assurance,Bashundhara R/A,23.826622,90.452747,Under Construction,2027,1695,3,2,4,2,North,Yes,Yes,8500000
+Amin Mohammad Court,Amin Mohammad,Wari,23.715045,90.419207,Complete,2025,1674,3,2,3,6,East,Yes,Yes,8150000
+Navana Palace,Navana,Badda,23.787584,90.426127,Complete,2022,2434,4,5,3,10,North,Yes,Yes,13400000
+Sheltech Green Heights,Sheltech,Bashundhara R/A,23.825399,90.445426,Under Construction,2026,2722,4,5,2,8,North,Yes,No,15850000
+Rupayan Horizon,Rupayan,Badda,23.78455,90.420773,Complete,2017,2278,3,4,2,3,North,Yes,No,10550000
+Bashundhara Skyline,Bashundhara,Uttara,23.880591,90.373988,Complete,2011,2722,4,3,3,14,South,Yes,No,16500000
+Sheltech Grand,Sheltech,Rampura,23.756389,90.417288,Complete,2019,1753,2,2,2,3,East,Yes,No,7800000
+Bashundhara Horizon,Bashundhara,Motijheel,23.735712,90.421726,Under Construction,2028,2083,3,3,2,8,East,Yes,Yes,10850000
+Jamuna Builders Skyline,Jamuna Builders,Gulshan,23.790717,90.407911,Complete,2013,1621,3,2,3,6,North,No,Yes,11800000
+Jamuna Builders Skyline,Jamuna Builders,Rampura,23.763939,90.42917,Complete,2008,2446,4,5,4,7,South,Yes,Yes,9700000
+Concord Residency,Concord,Uttara,23.879721,90.382942,Complete,2022,1953,3,3,3,4,East,Yes,Yes,13850000
+Concord Park View,Concord,Mirpur,23.79804,90.359427,Under Construction,2026,1823,3,4,4,4,North,No,No,7950000
+Assurance Grand,Assurance,Motijheel,23.735545,90.409529,Complete,2008,1926,3,3,4,5,East,Yes,Yes,12250000
+Rupayan Garden,Rupayan,Dhanmondi,23.753137,90.373232,Under Construction,2027,1781,3,4,2,12,North,Yes,Yes,14600000
+Bashundhara Crest,Bashundhara,Khilgaon,23.755034,90.423392,Under Construction,2029,1568,4,3,3,1,North,Yes,Yes,6100000

@@ -1,0 +1,46 @@
+# Chalate: cp .env.example .env  (ba: uv run python -m scripts.init_env)  tarpor:  docker compose up --build
+# Service: db (PostgreSQL + pgvector), embeddings (Hugging Face TEI, free, Bangla-o bojhe), api (FastAPI + frontend)
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: flatdb
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d flatdb"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    ports:
+      - "5432:5432"
+
+  embeddings:
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.10
+    command: --model-id intfloat/multilingual-e5-small
+    volumes:
+      - embed_cache:/data
+    ports:
+      - "8080:80"
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/flatdb
+      EMBEDDING_PROVIDER: tei
+      EMBEDDING_TEI_URL: http://embeddings:80
+      RUN_SEED: "true"
+    depends_on:
+      db:
+        condition: service_healthy
+      embeddings:
+        condition: service_started
+    ports:
+      - "8000:8000"
+
+volumes:
+  pgdata:
+  embed_cache:
